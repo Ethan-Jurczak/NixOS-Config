@@ -1,2 +1,2 @@
 # NixOS-Config
-My NixOS system configureation files
+My NixOS system configuration files

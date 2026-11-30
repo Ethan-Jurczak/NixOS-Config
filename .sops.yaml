@@ -1,0 +1,15 @@
+#sops.yaml secrets
+#
+keys:
+  - &framework age1mfz3d8jeafmuumpgjfm43jktgwtkhwgwtt39srw07dw3r64765jswz96al
+creation_rules:
+  - path_regex: secrets/framework/secrets.yaml$
+    key_groups:
+      - age: [*framework]
+  - path_regex: secrets/tower/secrets.yaml$
+    key_groups:
+      - age: [*framework]
+  - path_regex: secrets/home/secrets.yaml$
+    key_groups:
+      - age: [*framework]
+
